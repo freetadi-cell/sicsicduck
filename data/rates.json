@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T08:32:35.730201+08:00",
+  "last_updated": "2026-12-01T08:32:26.111312+08:00",
   "source": "各銀行官網 / HKET香港經濟日報（補充）",
   "disclaimer": "利率僅供參考，一切資訊以銀行公布為準。數據自動更新，不構成投資建議。",
   "banks": [
@@ -815,12 +815,7 @@
           "exchange": null
         },
         "3m": {
-          "new_funds": {
-            "rate": 3.3,
-            "min_deposit": 1000000,
-            "note": "新資金定期存款優惠（100萬港元以上）",
-            "source": "bank"
-          },
+          "new_funds": null,
           "existing_funds": {
             "rate": 2.8,
             "min_deposit": 50000,
@@ -830,7 +825,12 @@
           "exchange": null
         },
         "4m": {
-          "new_funds": null,
+          "new_funds": {
+            "rate": 3.4,
+            "min_deposit": 1000000,
+            "note": "新資金定期存款優惠（100萬港元以上）",
+            "source": "bank"
+          },
           "existing_funds": {
             "rate": 2.85,
             "min_deposit": 50000,
@@ -840,7 +840,12 @@
           "exchange": null
         },
         "6m": {
-          "new_funds": null,
+          "new_funds": {
+            "rate": 3.5,
+            "min_deposit": 1000000,
+            "note": "新資金定期存款優惠（100萬港元以上）",
+            "source": "bank"
+          },
           "existing_funds": {
             "rate": 2.75,
             "min_deposit": 50000,
@@ -887,6 +892,11 @@
           "exchange": null
         },
         "3m": {
+          "new_funds": null,
+          "existing_funds": null,
+          "exchange": null
+        },
+        "4m": {
           "new_funds": {
             "rate": 4.3,
             "min_deposit": 65000,
@@ -896,13 +906,13 @@
           "existing_funds": null,
           "exchange": null
         },
-        "4m": {
-          "new_funds": null,
-          "existing_funds": null,
-          "exchange": null
-        },
         "6m": {
-          "new_funds": null,
+          "new_funds": {
+            "rate": 4.4,
+            "min_deposit": 65000,
+            "note": "新資金定期存款優惠（65,000美元以上）",
+            "source": "bank"
+          },
           "existing_funds": null,
           "exchange": null
         },
@@ -1161,7 +1171,7 @@
           "source": "bank"
         },
         "3m": {
-          "rate": 2.83,
+          "rate": 2.93,
           "min_deposit": 10000,
           "note": "網上銀行/流動銀行定期存款利率",
           "source": "bank"
@@ -1240,7 +1250,7 @@
       "logo_color": "#003B6F",
       "hkd": {
         "1m": {
-          "rate": 2.4,
+          "rate": 2.6,
           "min_deposit": 500000,
           "note": "定期存款年利率",
           "source": "bank"
@@ -1701,31 +1711,31 @@
           "source": "bank"
         },
         "3m": {
-          "rate": 2.8,
-          "min_deposit": 1,
-          "note": "象象銀行港元定期存款",
-          "source": "bank"
-        },
-        "4m": {
           "rate": 2.9,
           "min_deposit": 1,
           "note": "象象銀行港元定期存款",
           "source": "bank"
         },
+        "4m": {
+          "rate": 2.95,
+          "min_deposit": 1,
+          "note": "象象銀行港元定期存款",
+          "source": "bank"
+        },
         "6m": {
-          "rate": 3.1,
+          "rate": 3.2,
           "min_deposit": 1,
           "note": "象象銀行港元定期存款",
           "source": "bank"
         },
         "9m": {
-          "rate": 3.1,
+          "rate": 3.3,
           "min_deposit": 1,
           "note": "象象銀行港元定期存款",
           "source": "bank"
         },
         "12m": {
-          "rate": 3.45,
+          "rate": 3.5,
           "min_deposit": 1,
           "note": "象象銀行港元定期存款",
           "source": "bank"
