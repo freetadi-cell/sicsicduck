@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-02T03:10:45.140015",
+  "last_updated": "2026-12-02T04:10:47.307207",
   "timezone": "Asia/Hong_Kong",
   "source": "Yahoo Finance (即時報價)",
   "description": "Market Yield on US Treasury Securities",
   "current": {
     "3M": {
-      "yield": 4.213,
+      "yield": 4.207,
       "date": "2026-12-02",
       "series": "^IRX",
       "source": "Yahoo Finance (即時報價)"
@@ -40,7 +40,7 @@
       "date": "2026-12-02",
       "yields": {
         "3M": {
-          "yield": 4.213,
+          "yield": 4.207,
           "date": "2026-12-02",
           "series": "^IRX",
           "source": "Yahoo Finance (即時報價)"
