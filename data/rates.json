@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T08:32:41.880474+08:00",
+  "last_updated": "2026-12-04T08:32:55.926058+08:00",
   "source": "各銀行官網 / HKET香港經濟日報（補充）",
   "disclaimer": "利率僅供參考，一切資訊以銀行公布為準。數據自動更新，不構成投資建議。",
   "banks": [
@@ -293,52 +293,52 @@
       "logo_color": "#005594",
       "hkd": {
         "1m": {
-          "rate": 2.65,
+          "rate": 3.0,
           "fund_type": "existing_funds",
           "min_deposit": 1000000,
           "note": "Fubon+手機App定期存款",
           "source": "bank"
         },
         "2m": {
-          "rate": 2.75,
+          "rate": 3.0,
           "fund_type": "existing_funds",
           "min_deposit": 1000000,
           "note": "Fubon+手機App定期存款",
           "source": "bank"
         },
         "3m": {
-          "rate": 3.3,
+          "rate": 3.35,
           "fund_type": "new_funds",
           "min_deposit": 1000000,
           "note": "新資金定期存款優惠",
           "source": "bank",
-          "existing_funds_rate": 3.1
+          "existing_funds_rate": 3.2
         },
         "4m": {
-          "rate": 3.2,
+          "rate": 3.3,
           "fund_type": "existing_funds",
           "min_deposit": 1000000,
           "note": "Fubon+手機App定期存款",
           "source": "bank"
         },
         "6m": {
-          "rate": 3.45,
+          "rate": 3.5,
           "fund_type": "new_funds",
           "min_deposit": 1000000,
           "note": "新資金定期存款優惠",
           "source": "bank",
-          "existing_funds_rate": 3.35
+          "existing_funds_rate": 3.4
         },
         "12m": {
-          "rate": 3.6,
+          "rate": 3.65,
           "fund_type": "new_funds",
           "min_deposit": 1000000,
           "note": "新資金定期存款優惠",
           "source": "bank",
-          "existing_funds_rate": 3.5
+          "existing_funds_rate": 3.55
         },
         "9m": {
-          "rate": 3.45,
+          "rate": 3.5,
           "fund_type": "new_funds",
           "min_deposit": 1000000,
           "note": "新資金定期存款優惠",
@@ -1808,20 +1808,8 @@
       "type": "virtual",
       "logo_color": "#00B4D8",
       "hkd": {
-        "3m": {
-          "rate": 0.51,
-          "min_deposit": 1,
-          "note": "眾安銀行定期存款",
-          "source": "bank"
-        },
-        "4m": {
-          "rate": 0.61,
-          "min_deposit": 1,
-          "note": "眾安銀行定期存款",
-          "source": "bank"
-        },
         "12m": {
-          "rate": 2.01,
+          "rate": 0.1,
           "min_deposit": 1,
           "note": "眾安銀行定期存款",
           "source": "bank"
@@ -1829,7 +1817,7 @@
       },
       "usd": {
         "12m": {
-          "rate": 3.6,
+          "rate": 0.1,
           "min_deposit": 1,
           "note": "眾安銀行定期存款",
           "source": "bank"
