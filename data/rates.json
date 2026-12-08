@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T08:33:25.512291+08:00",
+  "last_updated": "2026-12-08T08:33:11.552727+08:00",
   "source": "各銀行官網 / HKET香港經濟日報（補充）",
   "disclaimer": "利率僅供參考，一切資訊以銀行公布為準。數據自動更新，不構成投資建議。",
   "banks": [
@@ -817,7 +817,7 @@
         "3m": {
           "new_funds": null,
           "existing_funds": {
-            "rate": 2.9,
+            "rate": 2.95,
             "min_deposit": 50000,
             "note": "網上定存特惠年利率",
             "source": "bank"
@@ -832,7 +832,7 @@
             "source": "bank"
           },
           "existing_funds": {
-            "rate": 2.9,
+            "rate": 2.95,
             "min_deposit": 50000,
             "note": "網上定存特惠年利率",
             "source": "bank"
@@ -847,7 +847,7 @@
             "source": "bank"
           },
           "existing_funds": {
-            "rate": 2.9,
+            "rate": 2.95,
             "min_deposit": 50000,
             "note": "網上定存特惠年利率",
             "source": "bank"
@@ -857,7 +857,7 @@
         "9m": {
           "new_funds": null,
           "existing_funds": {
-            "rate": 2.7,
+            "rate": 2.75,
             "min_deposit": 50000,
             "note": "網上定存特惠年利率",
             "source": "bank"
@@ -867,7 +867,7 @@
         "12m": {
           "new_funds": null,
           "existing_funds": {
-            "rate": 2.7,
+            "rate": 2.75,
             "min_deposit": 50000,
             "note": "網上定存特惠年利率",
             "source": "bank"
