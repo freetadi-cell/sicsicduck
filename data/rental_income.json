@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T16:31:08.892654+08:00",
+  "last_updated": "2026-12-10T16:30:51.353714+08:00",
   "source": "中原數據",
-  "price_update_note": "實用呎價：2026-12-09 更新（中原城市領先指數 CCL）",
+  "price_update_note": "實用呎價：2026-12-10 更新（中原城市領先指數 CCL）",
   "rent_update_note": "實用呎租：中原城市租金指數 CRI 最新數據",
   "disclaimer": "租金回報率 = 每呎租金 × 12 / 呎價 × 100%。數據僅供參考，不構成投資建議。",
   "estates": [
@@ -11,7 +11,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 8200,
-      "avg_rent_sqft": 30.93,
+      "avg_rent_sqft": 31,
       "yield": 4.94,
       "building_age": 44
     },
@@ -21,7 +21,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 13088,
-      "avg_rent_sqft": 46.66,
+      "avg_rent_sqft": 46.89,
       "yield": 4.4,
       "building_age": 40
     },
@@ -31,7 +31,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11859,
-      "avg_rent_sqft": 41.58,
+      "avg_rent_sqft": 41.67,
       "yield": 4.36,
       "building_age": 37
     },
@@ -41,7 +41,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13852,
-      "avg_rent_sqft": 46.35,
+      "avg_rent_sqft": 48.32,
       "yield": 4.35,
       "building_age": null
     },
@@ -51,7 +51,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 15576,
-      "avg_rent_sqft": 48.52,
+      "avg_rent_sqft": 48.09,
       "yield": 4.29,
       "building_age": 43
     },
@@ -61,7 +61,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 15186,
-      "avg_rent_sqft": 46.3,
+      "avg_rent_sqft": 47.19,
       "yield": 4.27,
       "building_age": 44
     },
@@ -71,7 +71,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10709,
-      "avg_rent_sqft": 34.36,
+      "avg_rent_sqft": 34.2,
       "yield": 4.26,
       "building_age": 44
     },
@@ -81,7 +81,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 9792,
-      "avg_rent_sqft": 31.55,
+      "avg_rent_sqft": 31.89,
       "yield": 4.22,
       "building_age": 42
     },
@@ -91,7 +91,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11757,
-      "avg_rent_sqft": 40.27,
+      "avg_rent_sqft": 40.32,
       "yield": 4.2,
       "building_age": 41
     },
@@ -101,7 +101,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 9893,
-      "avg_rent_sqft": 31.92,
+      "avg_rent_sqft": 31.89,
       "yield": 4.2,
       "building_age": 34
     },
@@ -111,7 +111,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 16193,
-      "avg_rent_sqft": 58.07,
+      "avg_rent_sqft": 53.69,
       "yield": 4.15,
       "building_age": 35
     },
@@ -121,7 +121,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 11984,
-      "avg_rent_sqft": 38.13,
+      "avg_rent_sqft": 37.96,
       "yield": 4.09,
       "building_age": 44
     },
@@ -131,7 +131,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 17724,
-      "avg_rent_sqft": 58.37,
+      "avg_rent_sqft": 60.14,
       "yield": 4.09,
       "building_age": 19
     },
@@ -141,7 +141,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 10921,
-      "avg_rent_sqft": 36.58,
+      "avg_rent_sqft": 38.78,
       "yield": 4.07,
       "building_age": 58
     },
@@ -151,7 +151,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 17977,
-      "avg_rent_sqft": 54.67,
+      "avg_rent_sqft": 53.6,
       "yield": 4.05,
       "building_age": 28
     },
@@ -161,7 +161,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 13237,
-      "avg_rent_sqft": 45.64,
+      "avg_rent_sqft": 42.26,
       "yield": 4.04,
       "building_age": 40
     },
@@ -171,7 +171,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11810,
-      "avg_rent_sqft": 38.88,
+      "avg_rent_sqft": 38.26,
       "yield": 4.03,
       "building_age": 40
     },
@@ -181,7 +181,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 28092,
-      "avg_rent_sqft": 85.07,
+      "avg_rent_sqft": 89.59,
       "yield": 3.98,
       "building_age": null
     },
@@ -191,7 +191,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 14913,
-      "avg_rent_sqft": 51.01,
+      "avg_rent_sqft": 49.48,
       "yield": 3.96,
       "building_age": 41
     },
@@ -201,7 +201,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11430,
-      "avg_rent_sqft": 36.39,
+      "avg_rent_sqft": 36.43,
       "yield": 3.96,
       "building_age": 27
     },
@@ -211,7 +211,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 12543,
-      "avg_rent_sqft": 39.14,
+      "avg_rent_sqft": 38.9,
       "yield": 3.92,
       "building_age": 45
     },
@@ -221,7 +221,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 9440,
-      "avg_rent_sqft": 27.69,
+      "avg_rent_sqft": 27.61,
       "yield": 3.91,
       "building_age": 38
     },
@@ -231,7 +231,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 11257,
-      "avg_rent_sqft": 36.04,
+      "avg_rent_sqft": 36.7,
       "yield": 3.9,
       "building_age": 46
     },
@@ -241,7 +241,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 13257,
-      "avg_rent_sqft": 43.32,
+      "avg_rent_sqft": 43.76,
       "yield": 3.88,
       "building_age": 45
     },
@@ -251,7 +251,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 13935,
-      "avg_rent_sqft": 45.91,
+      "avg_rent_sqft": 49.28,
       "yield": 3.86,
       "building_age": 45
     },
@@ -261,7 +261,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 12241,
-      "avg_rent_sqft": 32.84,
+      "avg_rent_sqft": 35.18,
       "yield": 3.82,
       "building_age": 38
     },
@@ -271,7 +271,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 17859,
-      "avg_rent_sqft": 53.63,
+      "avg_rent_sqft": 53.82,
       "yield": 3.8,
       "building_age": 41
     },
@@ -281,7 +281,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10521,
-      "avg_rent_sqft": 33.07,
+      "avg_rent_sqft": 32.15,
       "yield": 3.77,
       "building_age": 23
     },
@@ -291,7 +291,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 17847,
-      "avg_rent_sqft": 52.28,
+      "avg_rent_sqft": 54.14,
       "yield": 3.75,
       "building_age": 26
     },
@@ -301,7 +301,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11851,
-      "avg_rent_sqft": 40.43,
+      "avg_rent_sqft": 40.72,
       "yield": 3.75,
       "building_age": 41
     },
@@ -311,7 +311,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11106,
-      "avg_rent_sqft": 34.94,
+      "avg_rent_sqft": 36.17,
       "yield": 3.75,
       "building_age": 38
     },
@@ -321,7 +321,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13434,
-      "avg_rent_sqft": 38.7,
+      "avg_rent_sqft": 39.75,
       "yield": 3.75,
       "building_age": 41
     },
@@ -331,7 +331,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 8966,
-      "avg_rent_sqft": 26.92,
+      "avg_rent_sqft": 25.96,
       "yield": 3.74,
       "building_age": 42
     },
@@ -341,7 +341,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 16441,
-      "avg_rent_sqft": 48.72,
+      "avg_rent_sqft": 49.16,
       "yield": 3.72,
       "building_age": 23
     },
@@ -351,7 +351,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10191,
-      "avg_rent_sqft": 28.35,
+      "avg_rent_sqft": 28.66,
       "yield": 3.71,
       "building_age": 37
     },
@@ -361,7 +361,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11678,
-      "avg_rent_sqft": 30.94,
+      "avg_rent_sqft": 32.7,
       "yield": 3.7,
       "building_age": 28
     },
@@ -371,7 +371,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 14229,
-      "avg_rent_sqft": 40.79,
+      "avg_rent_sqft": 41.5,
       "yield": 3.69,
       "building_age": 28
     },
@@ -381,7 +381,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11416,
-      "avg_rent_sqft": 32.38,
+      "avg_rent_sqft": 32.42,
       "yield": 3.69,
       "building_age": 11
     },
@@ -391,7 +391,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 8776,
-      "avg_rent_sqft": 25.79,
+      "avg_rent_sqft": 25.3,
       "yield": 3.69,
       "building_age": null
     },
@@ -401,7 +401,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 16013,
-      "avg_rent_sqft": 49.29,
+      "avg_rent_sqft": 49.35,
       "yield": 3.68,
       "building_age": 27
     },
@@ -411,7 +411,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10770,
-      "avg_rent_sqft": 30.86,
+      "avg_rent_sqft": 30.9,
       "yield": 3.68,
       "building_age": 43
     },
@@ -421,7 +421,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 13230,
-      "avg_rent_sqft": 40.68,
+      "avg_rent_sqft": 39.22,
       "yield": 3.67,
       "building_age": 35
     },
@@ -431,7 +431,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13705,
-      "avg_rent_sqft": 39.12,
+      "avg_rent_sqft": 37.94,
       "yield": 3.66,
       "building_age": 37
     },
@@ -441,7 +441,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 13520,
-      "avg_rent_sqft": 41.96,
+      "avg_rent_sqft": 40.17,
       "yield": 3.65,
       "building_age": 40
     },
@@ -451,7 +451,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 13952,
-      "avg_rent_sqft": 43.29,
+      "avg_rent_sqft": 45.58,
       "yield": 3.62,
       "building_age": 40
     },
@@ -461,7 +461,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 14863,
-      "avg_rent_sqft": 46.01,
+      "avg_rent_sqft": 43.99,
       "yield": 3.62,
       "building_age": 37
     },
@@ -471,7 +471,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 14452,
-      "avg_rent_sqft": 45.91,
+      "avg_rent_sqft": 44.1,
       "yield": 3.62,
       "building_age": 37
     },
@@ -481,7 +481,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 9339,
-      "avg_rent_sqft": 27.37,
+      "avg_rent_sqft": 27.44,
       "yield": 3.6,
       "building_age": 22
     },
@@ -491,7 +491,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 15648,
-      "avg_rent_sqft": 48.1,
+      "avg_rent_sqft": 50.52,
       "yield": 3.59,
       "building_age": 24
     },
@@ -501,7 +501,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 22206,
-      "avg_rent_sqft": 69.96,
+      "avg_rent_sqft": 69.64,
       "yield": 3.58,
       "building_age": 19
     },
@@ -511,7 +511,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10006,
-      "avg_rent_sqft": 29.25,
+      "avg_rent_sqft": 28.47,
       "yield": 3.56,
       "building_age": 22
     },
@@ -521,7 +521,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11716,
-      "avg_rent_sqft": 32.54,
+      "avg_rent_sqft": 33.72,
       "yield": 3.55,
       "building_age": 25
     },
@@ -531,7 +531,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13034,
-      "avg_rent_sqft": 35.33,
+      "avg_rent_sqft": 34.71,
       "yield": 3.55,
       "building_age": 21
     },
@@ -541,7 +541,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 14505,
-      "avg_rent_sqft": 43.1,
+      "avg_rent_sqft": 45.7,
       "yield": 3.54,
       "building_age": 27
     },
@@ -551,7 +551,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 15129,
-      "avg_rent_sqft": 48.45,
+      "avg_rent_sqft": 46.27,
       "yield": 3.53,
       "building_age": 37
     },
@@ -561,7 +561,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10794,
-      "avg_rent_sqft": 32.53,
+      "avg_rent_sqft": 35.45,
       "yield": 3.53,
       "building_age": 36
     },
@@ -571,7 +571,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10358,
-      "avg_rent_sqft": 27.98,
+      "avg_rent_sqft": 27.9,
       "yield": 3.51,
       "building_age": 34
     },
@@ -581,7 +581,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11976,
-      "avg_rent_sqft": 36.93,
+      "avg_rent_sqft": 36.97,
       "yield": 3.49,
       "building_age": 28
     },
@@ -591,7 +591,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10160,
-      "avg_rent_sqft": 32.01,
+      "avg_rent_sqft": 32.1,
       "yield": 3.49,
       "building_age": 37
     },
@@ -601,7 +601,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 11793,
-      "avg_rent_sqft": 34.89,
+      "avg_rent_sqft": 36.38,
       "yield": 3.48,
       "building_age": 36
     },
@@ -611,7 +611,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 10823,
-      "avg_rent_sqft": 34.54,
+      "avg_rent_sqft": 33.89,
       "yield": 3.48,
       "building_age": 21
     },
@@ -621,7 +621,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 10941,
-      "avg_rent_sqft": 31.47,
+      "avg_rent_sqft": 31.95,
       "yield": 3.47,
       "building_age": 17
     },
@@ -631,7 +631,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 14623,
-      "avg_rent_sqft": 44.9,
+      "avg_rent_sqft": 40.38,
       "yield": 3.46,
       "building_age": 44
     },
@@ -641,7 +641,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 9511,
-      "avg_rent_sqft": 26.88,
+      "avg_rent_sqft": 26.94,
       "yield": 3.46,
       "building_age": 37
     },
@@ -651,7 +651,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10771,
-      "avg_rent_sqft": 32.66,
+      "avg_rent_sqft": 31.75,
       "yield": 3.44,
       "building_age": 34
     },
@@ -661,7 +661,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 10219,
-      "avg_rent_sqft": 29.6,
+      "avg_rent_sqft": 29.79,
       "yield": 3.44,
       "building_age": 21
     },
@@ -671,7 +671,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 15247,
-      "avg_rent_sqft": 43.01,
+      "avg_rent_sqft": 41,
       "yield": 3.42,
       "building_age": 34
     },
@@ -681,7 +681,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 13998,
-      "avg_rent_sqft": 43.03,
+      "avg_rent_sqft": 46.56,
       "yield": 3.42,
       "building_age": 29
     },
@@ -691,7 +691,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 18528,
-      "avg_rent_sqft": 44.61,
+      "avg_rent_sqft": 44.72,
       "yield": 3.42,
       "building_age": 26
     },
@@ -701,7 +701,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 14807,
-      "avg_rent_sqft": 41.21,
+      "avg_rent_sqft": 41.59,
       "yield": 3.42,
       "building_age": 31
     },
@@ -711,7 +711,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 20920,
-      "avg_rent_sqft": 64.49,
+      "avg_rent_sqft": 60.4,
       "yield": 3.4,
       "building_age": 22
     },
@@ -721,7 +721,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 12137,
-      "avg_rent_sqft": 33.52,
+      "avg_rent_sqft": 28.68,
       "yield": 3.39,
       "building_age": 24
     },
@@ -731,7 +731,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 9469,
-      "avg_rent_sqft": 26.1,
+      "avg_rent_sqft": 27.34,
       "yield": 3.38,
       "building_age": 40
     },
@@ -741,7 +741,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 12195,
-      "avg_rent_sqft": 34.98,
+      "avg_rent_sqft": 34.83,
       "yield": 3.36,
       "building_age": null
     },
@@ -751,7 +751,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 8897,
-      "avg_rent_sqft": 25.75,
+      "avg_rent_sqft": 27,
       "yield": 3.36,
       "building_age": 35
     },
@@ -761,7 +761,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13859,
-      "avg_rent_sqft": 34.24,
+      "avg_rent_sqft": 34.07,
       "yield": 3.36,
       "building_age": 30
     },
@@ -771,7 +771,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 15378,
-      "avg_rent_sqft": 48.26,
+      "avg_rent_sqft": 50.11,
       "yield": 3.34,
       "building_age": 22
     },
@@ -781,7 +781,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 12721,
-      "avg_rent_sqft": 38.55,
+      "avg_rent_sqft": 36.81,
       "yield": 3.33,
       "building_age": 31
     },
@@ -791,7 +791,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11185,
-      "avg_rent_sqft": 32.72,
+      "avg_rent_sqft": 32.34,
       "yield": 3.33,
       "building_age": 11
     },
@@ -801,7 +801,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 15226,
-      "avg_rent_sqft": 40.39,
+      "avg_rent_sqft": 37.32,
       "yield": 3.31,
       "building_age": null
     },
@@ -811,7 +811,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 12035,
-      "avg_rent_sqft": 35.33,
+      "avg_rent_sqft": 33.04,
       "yield": 3.3,
       "building_age": 13
     },
@@ -821,7 +821,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 15094,
-      "avg_rent_sqft": 44.53,
+      "avg_rent_sqft": 43.99,
       "yield": 3.29,
       "building_age": 39
     },
@@ -831,7 +831,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 17280,
-      "avg_rent_sqft": 48.37,
+      "avg_rent_sqft": 48.66,
       "yield": 3.29,
       "building_age": 16
     },
@@ -841,7 +841,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 17291,
-      "avg_rent_sqft": 47.04,
+      "avg_rent_sqft": 49.24,
       "yield": 3.28,
       "building_age": 22
     },
@@ -851,7 +851,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11608,
-      "avg_rent_sqft": 34.85,
+      "avg_rent_sqft": 33.66,
       "yield": 3.26,
       "building_age": 22
     },
@@ -861,7 +861,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 19479,
-      "avg_rent_sqft": 51.76,
+      "avg_rent_sqft": 52.13,
       "yield": 3.23,
       "building_age": 22
     },
@@ -871,7 +871,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 14113,
-      "avg_rent_sqft": 40.79,
+      "avg_rent_sqft": 40.84,
       "yield": 3.23,
       "building_age": 17
     },
@@ -881,7 +881,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 16931,
-      "avg_rent_sqft": 46.97,
+      "avg_rent_sqft": 49.85,
       "yield": 3.21,
       "building_age": 29
     },
@@ -891,7 +891,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 20956,
-      "avg_rent_sqft": 54.62,
+      "avg_rent_sqft": 53.64,
       "yield": 3.2,
       "building_age": 23
     },
@@ -901,7 +901,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 18659,
-      "avg_rent_sqft": 52.72,
+      "avg_rent_sqft": 52.08,
       "yield": 3.2,
       "building_age": null
     },
@@ -911,7 +911,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 16912,
-      "avg_rent_sqft": 51.35,
+      "avg_rent_sqft": 48.28,
       "yield": 3.2,
       "building_age": 21
     },
@@ -921,7 +921,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 22376,
-      "avg_rent_sqft": 59.14,
+      "avg_rent_sqft": 62.05,
       "yield": 3.19,
       "building_age": 17
     },
@@ -931,7 +931,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 16722,
-      "avg_rent_sqft": 45.54,
+      "avg_rent_sqft": 44.48,
       "yield": 3.19,
       "building_age": 26
     },
@@ -941,7 +941,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 16065,
-      "avg_rent_sqft": 48.42,
+      "avg_rent_sqft": 45.95,
       "yield": 3.19,
       "building_age": 24
     },
@@ -951,7 +951,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 15167,
-      "avg_rent_sqft": 43.35,
+      "avg_rent_sqft": 42.28,
       "yield": 3.19,
       "building_age": 13
     },
@@ -961,7 +961,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 15722,
-      "avg_rent_sqft": 44.36,
+      "avg_rent_sqft": 43.82,
       "yield": 3.18,
       "building_age": 28
     },
@@ -971,7 +971,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 20778,
-      "avg_rent_sqft": 51.27,
+      "avg_rent_sqft": 55.67,
       "yield": 3.18,
       "building_age": 25
     },
@@ -981,7 +981,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 17093,
-      "avg_rent_sqft": 47.06,
+      "avg_rent_sqft": 49.17,
       "yield": 3.17,
       "building_age": 17
     },
@@ -991,7 +991,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11832,
-      "avg_rent_sqft": 31.56,
+      "avg_rent_sqft": 31.59,
       "yield": 3.17,
       "building_age": 17
     },
@@ -1001,7 +1001,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 17640,
-      "avg_rent_sqft": 41.72,
+      "avg_rent_sqft": 45.53,
       "yield": 3.17,
       "building_age": 27
     },
@@ -1011,7 +1011,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 12532,
-      "avg_rent_sqft": 29.68,
+      "avg_rent_sqft": 29.58,
       "yield": 3.17,
       "building_age": 25
     },
@@ -1021,7 +1021,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 15141,
-      "avg_rent_sqft": 37.58,
+      "avg_rent_sqft": 41.65,
       "yield": 3.16,
       "building_age": 46
     },
@@ -1031,7 +1031,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 11530,
-      "avg_rent_sqft": 31.9,
+      "avg_rent_sqft": 31.58,
       "yield": 3.16,
       "building_age": 22
     },
@@ -1041,7 +1041,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 15339,
-      "avg_rent_sqft": 44.27,
+      "avg_rent_sqft": 44.37,
       "yield": 3.15,
       "building_age": 21
     },
@@ -1051,7 +1051,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 18584,
-      "avg_rent_sqft": 60.96,
+      "avg_rent_sqft": 56.65,
       "yield": 3.14,
       "building_age": 27
     },
@@ -1061,7 +1061,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 20187,
-      "avg_rent_sqft": 54.68,
+      "avg_rent_sqft": 55.19,
       "yield": 3.14,
       "building_age": 20
     },
@@ -1071,7 +1071,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 9467,
-      "avg_rent_sqft": 27.87,
+      "avg_rent_sqft": 26.93,
       "yield": 3.14,
       "building_age": 18
     },
@@ -1081,7 +1081,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 16884,
-      "avg_rent_sqft": 47.69,
+      "avg_rent_sqft": 46.21,
       "yield": 3.13,
       "building_age": 48
     },
@@ -1091,7 +1091,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 19228,
-      "avg_rent_sqft": 51.07,
+      "avg_rent_sqft": 49.85,
       "yield": 3.11,
       "building_age": null
     },
@@ -1101,7 +1101,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 22635,
-      "avg_rent_sqft": 62.3,
+      "avg_rent_sqft": 62.16,
       "yield": 3.1,
       "building_age": 22
     },
@@ -1111,7 +1111,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 25144,
-      "avg_rent_sqft": 60.28,
+      "avg_rent_sqft": 52.73,
       "yield": 3.1,
       "building_age": null
     },
@@ -1121,7 +1121,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 18614,
-      "avg_rent_sqft": 46.03,
+      "avg_rent_sqft": 44.51,
       "yield": 3.09,
       "building_age": 22
     },
@@ -1131,7 +1131,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13535,
-      "avg_rent_sqft": 37.89,
+      "avg_rent_sqft": 37.55,
       "yield": 3.09,
       "building_age": 43
     },
@@ -1141,7 +1141,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 21408,
-      "avg_rent_sqft": 54.51,
+      "avg_rent_sqft": 53.7,
       "yield": 3.08,
       "building_age": 28
     },
@@ -1151,7 +1151,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 17388,
-      "avg_rent_sqft": 51.32,
+      "avg_rent_sqft": 52.33,
       "yield": 3.08,
       "building_age": null
     },
@@ -1161,7 +1161,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 18504,
-      "avg_rent_sqft": 45.6,
+      "avg_rent_sqft": 46.61,
       "yield": 3.06,
       "building_age": 15
     },
@@ -1171,7 +1171,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 27811,
-      "avg_rent_sqft": 72.42,
+      "avg_rent_sqft": 67.52,
       "yield": 3.04,
       "building_age": 16
     },
@@ -1181,7 +1181,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 15285,
-      "avg_rent_sqft": 39.87,
+      "avg_rent_sqft": 39.38,
       "yield": 3.02,
       "building_age": 22
     },
@@ -1191,7 +1191,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 21047,
-      "avg_rent_sqft": 58.07,
+      "avg_rent_sqft": 56.27,
       "yield": 3.01,
       "building_age": 23
     },
@@ -1201,7 +1201,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 17098,
-      "avg_rent_sqft": 41.79,
+      "avg_rent_sqft": 41.84,
       "yield": 3.01,
       "building_age": 34
     },
@@ -1211,7 +1211,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13474,
-      "avg_rent_sqft": 34.7,
+      "avg_rent_sqft": 34.73,
       "yield": 2.99,
       "building_age": 24
     },
@@ -1221,7 +1221,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 18770,
-      "avg_rent_sqft": 49.03,
+      "avg_rent_sqft": 48.36,
       "yield": 2.96,
       "building_age": 18
     },
@@ -1231,7 +1231,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 19226,
-      "avg_rent_sqft": 56.42,
+      "avg_rent_sqft": 55.19,
       "yield": 2.93,
       "building_age": 21
     },
@@ -1241,7 +1241,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 27846,
-      "avg_rent_sqft": 67.34,
+      "avg_rent_sqft": 67.91,
       "yield": 2.93,
       "building_age": 15
     },
@@ -1251,7 +1251,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 17597,
-      "avg_rent_sqft": 42.64,
+      "avg_rent_sqft": 44.02,
       "yield": 2.9,
       "building_age": 24
     },
@@ -1261,7 +1261,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 13221,
-      "avg_rent_sqft": 36.79,
+      "avg_rent_sqft": 39.94,
       "yield": 2.9,
       "building_age": 31
     },
@@ -1271,7 +1271,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 20464,
-      "avg_rent_sqft": 50.79,
+      "avg_rent_sqft": 51.35,
       "yield": 2.88,
       "building_age": 19
     },
@@ -1281,7 +1281,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 21373,
-      "avg_rent_sqft": 53.64,
+      "avg_rent_sqft": 53.5,
       "yield": 2.87,
       "building_age": 36
     },
@@ -1291,7 +1291,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 15679,
-      "avg_rent_sqft": 37.79,
+      "avg_rent_sqft": 37.65,
       "yield": 2.85,
       "building_age": 13
     },
@@ -1301,7 +1301,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 23057,
-      "avg_rent_sqft": 52.46,
+      "avg_rent_sqft": 58.73,
       "yield": 2.84,
       "building_age": 16
     },
@@ -1311,7 +1311,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 16516,
-      "avg_rent_sqft": 46.77,
+      "avg_rent_sqft": 49.52,
       "yield": 2.84,
       "building_age": 21
     },
@@ -1321,7 +1321,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 19509,
-      "avg_rent_sqft": 49.57,
+      "avg_rent_sqft": 48.76,
       "yield": 2.82,
       "building_age": 16
     },
@@ -1331,7 +1331,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 15288,
-      "avg_rent_sqft": 39.61,
+      "avg_rent_sqft": 38.83,
       "yield": 2.82,
       "building_age": 16
     },
@@ -1341,7 +1341,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 25332,
-      "avg_rent_sqft": 50.79,
+      "avg_rent_sqft": 49.18,
       "yield": 2.74,
       "building_age": 47
     },
@@ -1351,7 +1351,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 21480,
-      "avg_rent_sqft": 46.89,
+      "avg_rent_sqft": 50.6,
       "yield": 2.73,
       "building_age": 24
     },
@@ -1361,7 +1361,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 26336,
-      "avg_rent_sqft": 59.25,
+      "avg_rent_sqft": 60.64,
       "yield": 2.71,
       "building_age": 23
     },
@@ -1371,7 +1371,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 23298,
-      "avg_rent_sqft": 52.26,
+      "avg_rent_sqft": 53.62,
       "yield": 2.71,
       "building_age": 23
     },
@@ -1381,7 +1381,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 18495,
-      "avg_rent_sqft": 45.7,
+      "avg_rent_sqft": 45.11,
       "yield": 2.69,
       "building_age": 18
     },
@@ -1391,7 +1391,7 @@
       "district": "新界",
       "district_code": "nt",
       "avg_price_sqft": 12970,
-      "avg_rent_sqft": 27.88,
+      "avg_rent_sqft": 27.91,
       "yield": 2.68,
       "building_age": 31
     },
@@ -1401,7 +1401,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 21059,
-      "avg_rent_sqft": 46.05,
+      "avg_rent_sqft": 45.84,
       "yield": 2.65,
       "building_age": 47
     },
@@ -1411,7 +1411,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 23384,
-      "avg_rent_sqft": 51.75,
+      "avg_rent_sqft": 51.84,
       "yield": 2.61,
       "building_age": 26
     },
@@ -1421,7 +1421,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 26068,
-      "avg_rent_sqft": 53.19,
+      "avg_rent_sqft": 53.1,
       "yield": 2.55,
       "building_age": 22
     },
@@ -1431,7 +1431,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 29587,
-      "avg_rent_sqft": 56.55,
+      "avg_rent_sqft": 57.89,
       "yield": 2.51,
       "building_age": 31
     },
@@ -1441,7 +1441,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 27329,
-      "avg_rent_sqft": 61.92,
+      "avg_rent_sqft": 58.25,
       "yield": 2.41,
       "building_age": 21
     },
@@ -1451,7 +1451,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 23245,
-      "avg_rent_sqft": 55.02,
+      "avg_rent_sqft": 55.03,
       "yield": 2.4,
       "building_age": 23
     },
@@ -1461,7 +1461,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 29223,
-      "avg_rent_sqft": 55.4,
+      "avg_rent_sqft": 55.39,
       "yield": 2.29,
       "building_age": 33
     },
@@ -1471,7 +1471,7 @@
       "district": "九龍",
       "district_code": "kl",
       "avg_price_sqft": 36636,
-      "avg_rent_sqft": 76.28,
+      "avg_rent_sqft": 71.63,
       "yield": 2.29,
       "building_age": 21
     },
@@ -1481,7 +1481,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 41528,
-      "avg_rent_sqft": 73.54,
+      "avg_rent_sqft": 76.41,
       "yield": 2.08,
       "building_age": 23
     },
@@ -1491,7 +1491,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 28195,
-      "avg_rent_sqft": 53.08,
+      "avg_rent_sqft": 52.95,
       "yield": 2,
       "building_age": 35
     },
@@ -1501,7 +1501,7 @@
       "district": "香港",
       "district_code": "hk",
       "avg_price_sqft": 39402,
-      "avg_rent_sqft": 53.31,
+      "avg_rent_sqft": 53.18,
       "yield": 1.62,
       "building_age": 30
     }
