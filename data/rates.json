@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T08:32:56.721633+08:00",
+  "last_updated": "2026-12-14T08:32:54.640792+08:00",
   "source": "各銀行官網 / HKET香港經濟日報（補充）",
   "disclaimer": "利率僅供參考，一切資訊以銀行公布為準。數據自動更新，不構成投資建議。",
   "banks": [
@@ -575,13 +575,13 @@
       "hkd": {
         "3m": {
           "new_funds": {
-            "rate": 3.15,
+            "rate": 3.25,
             "min_deposit": 10000,
             "note": "新資金定期存款",
             "source": "bank"
           },
           "existing_funds": {
-            "rate": 3.05,
+            "rate": 3.15,
             "min_deposit": 10000,
             "note": "定期存款牌價利率",
             "source": "bank"
@@ -590,13 +590,13 @@
         },
         "6m": {
           "new_funds": {
-            "rate": 3.15,
+            "rate": 3.25,
             "min_deposit": 10000,
             "note": "新資金定期存款",
             "source": "bank"
           },
           "existing_funds": {
-            "rate": 3.05,
+            "rate": 3.15,
             "min_deposit": 10000,
             "note": "定期存款牌價利率",
             "source": "bank"
@@ -605,13 +605,13 @@
         },
         "12m": {
           "new_funds": {
-            "rate": 3.2,
+            "rate": 3.3,
             "min_deposit": 10000,
             "note": "新資金定期存款",
             "source": "bank"
           },
           "existing_funds": {
-            "rate": 3.1,
+            "rate": 3.2,
             "min_deposit": 10000,
             "note": "定期存款牌價利率",
             "source": "bank"
