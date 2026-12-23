@@ -1,41 +1,76 @@
 {
-  "last_updated": "2026-12-23T23:10:33.407655",
+  "last_updated": "2026-12-24T01:10:41.735342",
   "timezone": "Asia/Hong_Kong",
   "source": "Yahoo Finance (即時報價)",
   "description": "Market Yield on US Treasury Securities",
   "current": {
     "3M": {
-      "yield": 4.332,
-      "date": "2026-12-23",
+      "yield": 4.338,
+      "date": "2026-12-24",
       "series": "^IRX",
       "source": "Yahoo Finance (即時報價)"
     },
     "2Y": {
       "yield": 4.82,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "series": "2YY=F",
       "source": "Yahoo Finance (即時報價)"
     },
     "5Y": {
-      "yield": 4.876,
-      "date": "2026-12-23",
+      "yield": 4.882,
+      "date": "2026-12-24",
       "series": "^FVX",
       "source": "Yahoo Finance (即時報價)"
     },
     "10Y": {
-      "yield": 5.03,
-      "date": "2026-12-23",
+      "yield": 5.04,
+      "date": "2026-12-24",
       "series": "^TNX",
       "source": "Yahoo Finance (即時報價)"
     },
     "30Y": {
-      "yield": 5.419,
-      "date": "2026-12-23",
+      "yield": 5.437,
+      "date": "2026-12-24",
       "series": "^TYX",
       "source": "Yahoo Finance (即時報價)"
     }
   },
   "history": [
+    {
+      "date": "2026-12-24",
+      "yields": {
+        "3M": {
+          "yield": 4.338,
+          "date": "2026-12-24",
+          "series": "^IRX",
+          "source": "Yahoo Finance (即時報價)"
+        },
+        "2Y": {
+          "yield": 4.82,
+          "date": "2026-12-24",
+          "series": "2YY=F",
+          "source": "Yahoo Finance (即時報價)"
+        },
+        "5Y": {
+          "yield": 4.882,
+          "date": "2026-12-24",
+          "series": "^FVX",
+          "source": "Yahoo Finance (即時報價)"
+        },
+        "10Y": {
+          "yield": 5.04,
+          "date": "2026-12-24",
+          "series": "^TNX",
+          "source": "Yahoo Finance (即時報價)"
+        },
+        "30Y": {
+          "yield": 5.437,
+          "date": "2026-12-24",
+          "series": "^TYX",
+          "source": "Yahoo Finance (即時報價)"
+        }
+      }
+    },
     {
       "date": "2026-12-23",
       "yields": {
@@ -1046,41 +1081,6 @@
         "30Y": {
           "yield": 5.236,
           "date": "2026-11-25",
-          "series": "^TYX",
-          "source": "Yahoo Finance (即時報價)"
-        }
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "yields": {
-        "3M": {
-          "yield": 4.173,
-          "date": "2026-11-24",
-          "series": "^IRX",
-          "source": "Yahoo Finance (即時報價)"
-        },
-        "2Y": {
-          "yield": 4.75,
-          "date": "2026-11-24",
-          "series": "2YY=F",
-          "source": "Yahoo Finance (即時報價)"
-        },
-        "5Y": {
-          "yield": 4.722,
-          "date": "2026-11-24",
-          "series": "^FVX",
-          "source": "Yahoo Finance (即時報價)"
-        },
-        "10Y": {
-          "yield": 4.91,
-          "date": "2026-11-24",
-          "series": "^TNX",
-          "source": "Yahoo Finance (即時報價)"
-        },
-        "30Y": {
-          "yield": 5.295,
-          "date": "2026-11-24",
           "series": "^TYX",
           "source": "Yahoo Finance (即時報價)"
         }
