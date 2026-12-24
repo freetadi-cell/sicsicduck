@@ -1,6 +1,9 @@
 #!/bin/bash
 # 新聞更新腳本：抓取 → 選篇 → 摘要 → 建頁 → 推送
+# 注意：用 /usr/bin/python3（有 feedparser/bs4/requests）。唔好用裸 python3 —— Hermes
+# gateway 嘅 PATH 會先解到 Hermes 自己的 venv，嗰個冇 feedparser，會 ModuleNotFoundError。
 export PATH="/home/freet/.nvm/versions/node/v24.18.0/bin:$PATH"
+PY=/usr/bin/python3
 cd /home/freet/.openclaw/workspace/sicsicduck
 [ -f .env ] && export $(grep -v '^#' .env | xargs)
 
@@ -17,19 +20,19 @@ done
 export SIC_NEWS_NOTIFY="$NOTIFY_YES"
 
 # 1) 抓取新聞
-if ! python3 scripts/fetch_news.py >> /tmp/sicsicduck-news.log 2>&1; then
+if ! $PY scripts/fetch_news.py >> /tmp/sicsicduck-news.log 2>&1; then
   echo "❌ 新聞抓取失敗，請檢查 /tmp/sicsicduck-news.log"
   exit 1
 fi
 
 # 2) 揀選 top 3
-if ! python3 scripts/select_top.py --top 3 --max-per-source 1 >> /tmp/sicsicduck-news.log 2>&1; then
+if ! $PY scripts/select_top.py --top 3 --max-per-source 1 >> /tmp/sicsicduck-news.log 2>&1; then
   echo "[cron_news] select_top 失敗" >> /tmp/sicsicduck-news.log
 fi
 
 # 2.5) 清理 14 日以上舊新聞（news.json + articles_cache）
 find articles_cache -name '*.json' -mtime +14 -delete 2>/dev/null
-python3 - <<'PY'
+$PY - <<'PY'
 import json
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -47,7 +50,7 @@ if len(nj['articles']) != before:
 PY
 
 # 3) 摘要
-if ! python3 scripts/fetch_article_body.py --all-sources 10 >> /tmp/sicsicduck-news.log 2>&1; then
+if ! $PY scripts/fetch_article_body.py --all-sources 10 >> /tmp/sicsicduck-news.log 2>&1; then
   echo "[cron_news] 摘要生成失敗（已跳過）" >> /tmp/sicsicduck-news.log
 fi
 
