@@ -34,7 +34,7 @@ NEWS_FILE = DATA_DIR / "news.json"
 # ---- kimi-k3 API（同 fetch_article_body.py 一致）----
 OPENCLAW_CFG = Path("/home/freet/.openclaw/openclaw.json")
 API_BASE = "https://yuanyuaicloud.cn/v1"
-API_MODEL = "glm-5.2"
+API_MODEL = "deepseek-v4.1-flash"
 API_TIMEOUT = 30
 
 # ---- 置頂篇數 ----
