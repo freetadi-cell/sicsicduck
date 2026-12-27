@@ -99,7 +99,7 @@ for i in $(seq 1 $PUSH_RETRIES); do
     push_ok=1; break
   fi
   if echo "$out" | grep -qE 'could not read Username|Authentication failed|Permission denied \(publickey\)|Support for password authentication was removed|Invalid username or token|Repository not found'; then
-    push_err=$(echo "$out" | grep -m1 -E 'could not read Username|Authentication failed|Permission denied \(publickey\)|Support for password authentication was removed|Invalid username or token|Repository not found')
+    push_err=$(echo "$out" | grep -m1 -E 'could not read Username|Authentication failed|Permission denied \(publickey\)|Support for password authentication was removed|Invalid username or token|Repository not found' | tr -d '\r')
     echo "[cron_news] 推送認證失敗（唔重試）：$push_err" >> "$LOG"
     break
   fi
