@@ -1,10 +1,10 @@
 #!/bin/bash
 # 新聞更新腳本：抓取 → 選篇 → 摘要 → 建頁 → 推送
-# 注意：用 /usr/bin/python3（有 feedparser/bs4/requests）。唔好用裸 python3 —— Hermes
-# gateway 嘅 PATH 會先解到 Hermes 自己的 venv，嗰個冇 feedparser，會 ModuleNotFoundError。
+# 注意：用 workspace venv 嘅 python3（有 feedparser/bs4/requests/opencc）。唔好用裸 python3 ——
+# Hermes gateway 嘅 PATH 會先解到 Hermes 自己的 venv，嗰個冇 feedparser，會 ModuleNotFoundError。
 export PATH="/home/freet/.nvm/versions/node/v24.18.0/bin:$PATH"
-PY=/usr/bin/python3
-cd /home/freet/.openclaw/workspace/sicsicduck
+PY=/home/freet/.openclaw/workspace/sicsicduck/venv/bin/python3
+cd /home/freet/.openclaw/workspace/sicsicduck || exit 1
 [ -f .env ] && export $(grep -v '^#' .env | xargs)
 
 PUSH_TIMEOUT=60
