@@ -22,7 +22,11 @@ venv/
 .wrangler.toml
 
 # Dev / internal
-scripts/
+# 注意：用 scripts/* 而唔係 scripts/ — `scripts/` 整目錄排除之後，
+# 下面嘅 !negation 會失效（git 唔會 re-include 已排除目錄入面嘅 file），
+# 咁 update_dividend_stocks.py 下次改完又被 ignore 埋，cron 又會 exit 2。
+scripts/*
+!scripts/update_dividend_stocks.py
 research/
 docs/
 .github/
