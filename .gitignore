@@ -28,6 +28,7 @@ venv/
 # 咁 update_dividend_stocks.py 下次改完又被 ignore 埋，cron 又會 exit 2。
 scripts/*
 !scripts/update_dividend_stocks.py
+!scripts/cron_dividend.sh
 research/
 docs/
 .github/
