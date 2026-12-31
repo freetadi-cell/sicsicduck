@@ -4,13 +4,13 @@
 # Hermes gateway 嘅 PATH 會先解到 Hermes 自己的 venv，嗰個冇 feedparser，會 ModuleNotFoundError。
 #
 # GitHub 憑證唔放 workspace（re-clone 會蒸發）：
-#   ~/.hermes/profiles/chrissy/secrets/github_sicsicduck_deploy_key（chmod 600）
-#   ~/.hermes/profiles/chrissy/.env: SICSICDUCK_GIT_SSH_KEY=<上面路徑>
+#   ~/.hermes/secrets/github_sicsicduck_deploy_key（chmod 600）
+#   ~/.hermes/.env: SICSICDUCK_GIT_SSH_KEY=<上面路徑>
 #   pub key 加落 GitHub repo Settings → Deploy keys（write access）。
 #   冇 deploy key 時自動 fallback 用 HTTPS origin（靠 ~/.git-credentials）。
 export PATH="/home/freet/.nvm/versions/node/v24.18.0/bin:/usr/bin:/bin:$PATH"
 PY=/home/freet/.openclaw/workspace/sicsicduck/venv/bin/python3
-PROFILE_DIR=/home/freet/.hermes/profiles/chrissy
+PROFILE_DIR=/home/freet/.hermes
 cd /home/freet/.openclaw/workspace/sicsicduck || exit 1
 [ -f "$PROFILE_DIR/.env" ] && export $(grep -v '^#' "$PROFILE_DIR/.env" | xargs) 2>/dev/null
 [ -f .env ] && export $(grep -v '^#' .env | xargs) 2>/dev/null
